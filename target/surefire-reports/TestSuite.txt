@@ -1,0 +1,24 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 20.94 s <<< FAILURE! -- in TestSuite
+parallel.parallelRun.runScenario["Login with valid credentials", "Login Page Functionality"](3) -- Time elapsed: 8.721 s <<< FAILURE!
+java.lang.AssertionError: expected [Account Login] but found [My Account]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertEqualsImpl(Assert.java:137)
+	at org.testng.Assert.assertEquals(Assert.java:118)
+	at org.testng.Assert.assertEquals(Assert.java:453)
+	at org.testng.Assert.assertEquals(Assert.java:463)
+	at parallel.LoginPageStepDef.page_title_should_be(LoginPageStepDef.java:35)
+	at ✽.Page title should be "Account Login"(file:///C:/Users/priya/Workspace/Java/CucumberJunitFramework/cucumberJunitPOM/resources/parallel/LoginPage.feature:18)
+
+parallel.parallelRun.runScenario["Account Section Count", "Accouts Page Functionality"](5) -- Time elapsed: 11.23 s <<< FAILURE!
+java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:96)
+	at org.testng.Assert.failNotEquals(Assert.java:776)
+	at org.testng.Assert.assertTrue(Assert.java:44)
+	at org.testng.Assert.assertTrue(Assert.java:54)
+	at parallel.AccountsPageStepDef.user_gets_the_account_section_details(AccountsPageStepDef.java:49)
+	at ✽.user gets the account section details(file:///C:/Users/priya/Workspace/Java/CucumberJunitFramework/cucumberJunitPOM/resources/parallel/AccountPage.feature:15)
+

@@ -1,0 +1,2 @@
+file:resources/parallel/AccountPage.feature:13
+file:resources/parallel/LoginPage.feature:13

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite data-provider-thread-count="4" name="Failed suite [Cucumber Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="Cucumber Tests(failed)" verbose="0">
+    <classes>
+      <class name="parallel.parallelRun">
+        <methods>
+          <include name="runScenario" invocation-numbers="4 1"/>
+          <include name="tearDownClass"/>
+          <include name="setUpClass"/>
+        </methods>
+      </class> <!-- parallel.parallelRun -->
+    </classes>
+  </test> <!-- Cucumber Tests(failed) -->
+</suite> <!-- Failed suite [Cucumber Suite] -->

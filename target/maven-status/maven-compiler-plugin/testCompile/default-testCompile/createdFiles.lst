@@ -1,0 +1,5 @@
+parallel\LoginPageStepDef.class
+parallel\parallelRun.class
+parallel\AccountsPageStepDef.class
+parallel\FailedRun.class
+parallel\ApplicationHooks.class
